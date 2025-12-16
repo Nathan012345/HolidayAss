@@ -1,0 +1,48 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Grid Painter</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="panel">
+    <div class="row">
+      <label>Grid Width</label>
+      <input type="range" id="width" min="4" max="40" value="26">
+      <span id="widthVal">26</span>
+    </div>
+
+    <div class="row">
+      <label>Grid Height</label>
+      <input type="range"
+      id="height" min="4"
+       max="40" value="26">
+      <span id="heightVal">26</span>
+    </div>
+
+    <div class="row">
+      <label>Grid Height</label>
+      <input type="range" id="height" min="4" max="40" value="24">
+      <span id="heightVal">24</span>
+    </div>
+
+    <div class="row buttons">
+      <button class="create" id="createGrid">Create Grid</button>
+      <button class="clear" id="clearGrid">Clear</button>
+      <div class="color-wrapper">
+        <input type="color" id="colorPicker">
+      </div>
+      <button class="paint"
+ id="paintMode">Paint</button>
+      <button class="erase" id="eraseMode">Erase</button>
+    </div>
+  </div>
+
+  <div id="grid"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
